@@ -4,6 +4,8 @@ StockFlow is a full-stack MERN application for managing inventory, stock movemen
 
 It is designed as a beginner-friendly but portfolio-ready project. The app includes authentication, role-based access control, inventory tracking, dashboard analytics, and reporting tools for day-to-day stock management.
 
+Demo Link-> https://invenm.netlify.app/login
+
 ## What This Project Does
 
 This project helps a business manage its inventory digitally instead of tracking everything manually.
